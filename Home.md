@@ -34,6 +34,9 @@ and your database setting inside Application/database.php with the correct crede
 **Working demo**
 [Task Management](http://yubrajpokharel.com/taskmanagement/)
 
+admin: username: admin   password:: admin
+user: username: uraz   password:: yubraj
+
 **Donate:** [PayPal](https://www.paypal.me/yubrajpokharel)
 
 Enjou :+1: 
